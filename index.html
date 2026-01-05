@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Xnxt Store</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #0f172a;
+      color: white;
+    }
+    header {
+      background: #020617;
+      padding: 15px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      color: #22c55e;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .card {
+      background: #020617;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 0 10px #22c55e33;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .price {
+      color: #22c55e;
+      font-size: 18px;
+    }
+    button {
+      margin-top: 10px;
+      padding: 10px;
+      background: #22c55e;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background: #16a34a;
+    }
+  </style>
+</head>
+<body>
+
+<header>Xnxt Gaming Store</header>
+
+<div class="products">
+  <div class="card">
+    <img src="https://via.placeholder.com/250">
+    <h3>Gaming Headphone</h3>
+    <p class="price">₹799</p>
+    <button>Buy Now</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/250">
+    <h3>Gaming Mouse</h3>
+    <p class="price">₹499</p>
+    <button>Buy Now</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/250">
+    <h3>Keyboard RGB</h3>
+    <p class="price">₹999</p>
+    <button>Buy Now</button>
+  </div>
+</div>
+
+</body>
+</html>
